@@ -1,0 +1,23 @@
+# Ignore files without extensions
+*
+!*/
+!*.*
+!.gitignore
+
+# Compiled files
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Build directories
+bin/
+build/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
